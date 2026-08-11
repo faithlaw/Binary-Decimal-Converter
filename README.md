@@ -11,7 +11,7 @@ logic, microprocessors, and computer architecture.
 - Simple menu-driven interface
 - Loops until user chooses to exit
 
-## Challenge Extensions
+## Ideas to build on later
 - Add Hexadecimal conversion
 - Add Octal conversion
 - Validate that binary input only contains 0s and 1s
